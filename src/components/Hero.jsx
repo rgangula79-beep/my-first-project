@@ -3,7 +3,7 @@ import { ArrowRightIcon, LinkedInIcon, SparkIcon } from './Icons';
 
 export default function Hero() {
   return (
-    <section className="hero" id="top" aria-labelledby="hero-heading">
+    <section className="hero hero--editorial" id="top" aria-labelledby="hero-heading">
       <div className="hero__backdrop" aria-hidden="true">
         <div className="hero__orb hero__orb--blue" />
         <div className="hero__orb hero__orb--violet" />
@@ -17,25 +17,33 @@ export default function Hero() {
             <span>{PROFILE.tagline}</span>
           </div>
 
-          <h1 id="hero-heading" className="hero__title reveal" style={{ '--delay': '0.12s' }}>
-            Hello, I&apos;m <span className="gradient-text">{PROFILE.name}</span>
+          <p className="hero__overline reveal" style={{ '--delay': '0.1s' }}>
+            HELLO WORLD — WELCOME TO MY PORTFOLIO
+          </p>
+
+          <h1 id="hero-heading" className="hero__title reveal" style={{ '--delay': '0.15s' }}>
+            I&apos;m <span className="gradient-text">{PROFILE.shortName}.</span>
+            <br />
+            <span className="hero__title-line">I turn ideas into</span>
+            <br />
+            <span className="gradient-text">digital experiences.</span>
           </h1>
 
-          <p className="hero__subtitle reveal" style={{ '--delay': '0.2s' }}>
+          <p className="hero__subtitle reveal" style={{ '--delay': '0.22s' }}>
             {PROFILE.headline}
           </p>
 
-          <p className="hero__intro reveal" style={{ '--delay': '0.26s' }}>
+          <p className="hero__intro reveal" style={{ '--delay': '0.28s' }}>
             {PROFILE.intro}
           </p>
 
-          <div className="hero__actions reveal" style={{ '--delay': '0.32s' }}>
+          <div className="hero__actions reveal" style={{ '--delay': '0.34s' }}>
             <a href="#projects" className="btn btn--primary">
               <span>Explore my work</span>
               <ArrowRightIcon className="icon icon--sm" />
             </a>
             <a href="#contact" className="btn btn--glass">
-              <span>Get in touch</span>
+              <span>Let&apos;s connect</span>
             </a>
             <a
               href={PROFILE.socials.linkedin}
@@ -48,45 +56,38 @@ export default function Hero() {
               <span>LinkedIn</span>
             </a>
           </div>
+
+          <div className="hero__quickfacts reveal" style={{ '--delay': '0.4s' }}>
+            <span><strong>2029</strong> Graduation</span>
+            <i />
+            <span><strong>B.Tech</strong> Computer Science</span>
+            <i />
+            <span><strong>Always</strong> Learning</span>
+          </div>
         </div>
 
-        <aside className="hero__card glass-card reveal" style={{ '--delay': '0.28s' }} aria-label="Developer profile summary">
-          <div className="terminal-bar">
-            <div className="terminal-dots" aria-hidden="true">
-              <span />
-              <span />
-              <span />
+        <aside className="hero-visual reveal" style={{ '--delay': '0.25s' }} aria-label="Creative developer profile graphic">
+          <div className="hero-visual__orbit hero-visual__orbit--one" />
+          <div className="hero-visual__orbit hero-visual__orbit--two" />
+          <div className="hero-visual__spark hero-visual__spark--one" />
+          <div className="hero-visual__spark hero-visual__spark--two" />
+          <div className="hero-visual__main">
+            <span className="hero-visual__index">PORTFOLIO / 2026</span>
+            <div className="hero-visual__monogram">RK</div>
+            <span className="hero-visual__name">G. RAJESH KUMAR</span>
+            <span className="hero-visual__role">STUDENT · DEVELOPER IN PROGRESS</span>
+            <div className="hero-visual__rule" />
+            <div className="hero-visual__stack">
+              <span>WEB</span><span>JAVA</span><span>AI</span>
             </div>
-            <span className="terminal-label">about-me.json</span>
           </div>
-
-          <div className="profile-code">
-            <div className="code-row">
-              <span className="code-key">name</span>
-              <span className="code-val">&quot;{PROFILE.name}&quot;</span>
-            </div>
-            <div className="code-row">
-              <span className="code-key">degree</span>
-              <span className="code-val">&quot;B.Tech CSE&quot;</span>
-            </div>
-            <div className="code-row">
-              <span className="code-key">college</span>
-              <span className="code-val">&quot;Sri Indu College of Engg. &amp; Tech&quot;</span>
-            </div>
-            <div className="code-row">
-              <span className="code-key">graduation</span>
-              <span className="code-val code-val--accent">{PROFILE.education.graduationYear}</span>
-            </div>
-            <div className="code-block">
-              <span className="code-key">currentlyExploring</span>
-              <div className="code-tags">
-                {PROFILE.interests.map((interest) => (
-                  <span key={interest} className="mini-tag">
-                    {interest}
-                  </span>
-                ))}
-              </div>
-            </div>
+          <div className="hero-float hero-float--top">
+            <span className="hero-float__dot" />
+            <span>Curious mind</span>
+          </div>
+          <div className="hero-float hero-float--bottom">
+            <span className="hero-float__symbol">&lt;/&gt;</span>
+            <span>Building &amp; learning</span>
           </div>
         </aside>
       </div>
