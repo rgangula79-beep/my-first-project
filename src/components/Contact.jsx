@@ -10,126 +10,62 @@ export default function Contact() {
     event.preventDefault();
     const { name, email, message } = formState;
     if (!name.trim() || !email.trim() || !message.trim()) {
-      setStatusMsg('Please enter your name, email address, and message.');
+      setStatusMsg('Please complete all three fields before continuing.');
       return;
     }
-    setStatusMsg(
-      'Thanks for testing the contact form! Since this is a static frontend portfolio with no backend server, please reach out directly via LinkedIn or Instagram.'
-    );
-    setFormState({ name: '', email: '', message: '' });
+    setStatusMsg('Thanks for your message. Email delivery is not connected yet; please use LinkedIn to contact me for now.');
   };
 
   return (
-    <section className="section" id="contact" aria-labelledby="contact-heading">
+    <section className="section contact-section" id="contact" aria-labelledby="contact-heading">
       <div className="container">
         <div className="section-header">
-          <span className="section-eyebrow">06 / Connect &amp; Contact</span>
+          <span className="section-eyebrow">06 / Say hello</span>
           <h2 id="contact-heading" className="section-title">
-            Let&apos;s <span className="gradient-text">connect</span>
+            Have an idea or opportunity? <span className="gradient-text">Let&apos;s talk.</span>
           </h2>
           <p className="section-desc">
-            Open to learning opportunities, student collaborations, and conversations around web
-            development and AI.
+            I&apos;m open to learning opportunities, student collaborations, and conversations about web development and AI. Feel free to connect.
           </p>
         </div>
-
         <div className="contact-grid">
           <div className="contact-links">
-            <a
-              href={PROFILE.socials.linkedin}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="glass-card social-card"
-            >
-              <div className="social-card__icon social-card__icon--blue" aria-hidden="true">
-                <LinkedInIcon className="icon icon--md" />
-              </div>
-              <div className="social-card__text">
-                <h3>LinkedIn</h3>
-                <p>Connect professionally &amp; view my updates</p>
-              </div>
+            <a href={PROFILE.socials.linkedin} target="_blank" rel="noopener noreferrer" className="glass-card social-card">
+              <div className="social-card__icon social-card__icon--blue" aria-hidden="true"><LinkedInIcon className="icon icon--md" /></div>
+              <div className="social-card__text"><h3>LinkedIn</h3><p>Connect professionally</p></div>
               <ExternalLinkIcon className="icon icon--sm social-card__arrow" />
             </a>
-
-            <a
-              href={PROFILE.socials.instagram}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="glass-card social-card"
-            >
-              <div className="social-card__icon social-card__icon--violet" aria-hidden="true">
-                <InstagramIcon className="icon icon--md" />
-              </div>
-              <div className="social-card__text">
-                <h3>Instagram</h3>
-                <p>@_rajesh_153_</p>
-              </div>
+            <a href={PROFILE.socials.github} target="_blank" rel="noopener noreferrer" className="glass-card social-card">
+              <div className="social-card__icon" aria-hidden="true"><GitHubIcon className="icon icon--md" /></div>
+              <div className="social-card__text"><h3>GitHub</h3><p>Explore my code and learning projects</p></div>
               <ExternalLinkIcon className="icon icon--sm social-card__arrow" />
             </a>
-
-            <div className="glass-card social-card social-card--muted" aria-label="GitHub profile status">
-              <div className="social-card__icon" aria-hidden="true">
-                <GitHubIcon className="icon icon--md" />
-              </div>
-              <div className="social-card__text">
-                <h3>GitHub</h3>
-                <p>Profile URL not yet added (pending verified link)</p>
-              </div>
-              <span className="pending-tag">Pending</span>
-            </div>
+            <a href={PROFILE.socials.instagram} target="_blank" rel="noopener noreferrer" className="glass-card social-card">
+              <div className="social-card__icon social-card__icon--violet" aria-hidden="true"><InstagramIcon className="icon icon--md" /></div>
+              <div className="social-card__text"><h3>Instagram</h3><p>@_rajesh_153_</p></div>
+              <ExternalLinkIcon className="icon icon--sm social-card__arrow" />
+            </a>
           </div>
-
           <form className="glass-card contact-form" onSubmit={handleSubmit} noValidate>
-            <h3 className="card-subtitle">Quick Message Preview</h3>
-            <p className="card-muted">
-              Client-side validated form preview. For direct replies, please message me on LinkedIn.
-            </p>
-
-            <div className="field">
-              <label htmlFor="contact-name">Your Name</label>
-              <input
-                id="contact-name"
-                type="text"
-                value={formState.name}
-                onChange={(e) => setFormState((prev) => ({ ...prev, name: e.target.value }))}
-                placeholder="Enter your name"
-                required
-              />
+            <div className="contact-form__intro">
+              <span className="contact-form__kicker">A quick note</span>
+              <h3 className="card-subtitle">Send a message</h3>
+              <p className="card-muted">This form is currently a frontend preview. Email delivery will be connected in the next setup step.</p>
             </div>
-
             <div className="field">
-              <label htmlFor="contact-email">Email Address</label>
-              <input
-                id="contact-email"
-                type="email"
-                value={formState.email}
-                onChange={(e) => setFormState((prev) => ({ ...prev, email: e.target.value }))}
-                placeholder="you@example.com"
-                required
-              />
+              <label htmlFor="contact-name">Your name</label>
+              <input id="contact-name" type="text" autoComplete="name" value={formState.name} onChange={(e) => setFormState((prev) => ({ ...prev, name: e.target.value }))} placeholder="How should I address you?" required />
             </div>
-
             <div className="field">
-              <label htmlFor="contact-message">Message</label>
-              <textarea
-                id="contact-message"
-                rows="4"
-                value={formState.message}
-                onChange={(e) => setFormState((prev) => ({ ...prev, message: e.target.value }))}
-                placeholder="Write a message..."
-                required
-              />
+              <label htmlFor="contact-email">Email address</label>
+              <input id="contact-email" type="email" autoComplete="email" value={formState.email} onChange={(e) => setFormState((prev) => ({ ...prev, email: e.target.value }))} placeholder="you@example.com" required />
             </div>
-
-            <button type="submit" className="btn btn--primary">
-              Send Message
-            </button>
-
-            {statusMsg && (
-              <p className="form-feedback" role="status">
-                {statusMsg}
-              </p>
-            )}
+            <div className="field">
+              <label htmlFor="contact-message">Your message</label>
+              <textarea id="contact-message" rows="5" value={formState.message} onChange={(e) => setFormState((prev) => ({ ...prev, message: e.target.value }))} placeholder="Tell me a little about your idea or opportunity..." required />
+            </div>
+            <button type="submit" className="btn btn--primary contact-submit"><span>Preview message</span><ExternalLinkIcon className="icon icon--sm" /></button>
+            {statusMsg && <p className="form-feedback" role="status" aria-live="polite">{statusMsg}</p>}
           </form>
         </div>
       </div>

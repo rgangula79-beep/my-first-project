@@ -6,12 +6,12 @@ export default function Skills() {
     <section className="section" id="skills" aria-labelledby="skills-heading">
       <div className="container">
         <div className="section-header">
-          <span className="section-eyebrow">02 / Technical Skills</span>
+          <span className="section-eyebrow">02 / Skills in practice</span>
           <h2 id="skills-heading" className="section-title">
-            Core technologies &amp; <span className="gradient-text">programming foundations</span>
+            Tools I use. <span className="gradient-text">Foundations I&apos;m growing.</span>
           </h2>
           <p className="section-desc">
-            Languages and foundational software concepts I practice and build with.
+            A snapshot of the technologies and concepts I am practising through coursework and personal projects.
           </p>
         </div>
 
@@ -26,6 +26,7 @@ export default function Skills() {
               </div>
               <h3 className="skill-name">{skill.name}</h3>
               <p className="skill-desc">{skill.description}</p>
+              <span className="skill-footnote">Learning through practice</span>
             </article>
           ))}
         </div>

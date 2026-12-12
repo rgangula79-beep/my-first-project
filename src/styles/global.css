@@ -1277,3 +1277,53 @@ a.social-card:hover {
     transform: none;
   }
 }
+
+
+/* Portfolio refinement: interaction, focus, motion and responsive polish */
+::selection { background: rgba(99, 102, 241, 0.35); color: #fff; }
+:where(a, button, input, textarea) { -webkit-tap-highlight-color: transparent; }
+button:disabled { cursor: not-allowed; opacity: 0.65; }
+.btn:active { transform: translateY(0) scale(0.98); }
+.navbar__link:focus-visible, .btn:focus-visible, .shot-tab:focus-visible, .shot-thumb:focus-visible { outline: 2px solid var(--neon-blue); outline-offset: 4px; }
+.about-card, .interests-card, .project-showcase, .education-card, .contact-form, .contact-links { transition: transform 420ms cubic-bezier(.2,.8,.2,1), border-color var(--transition), box-shadow var(--transition); }
+.about-card:hover, .interests-card:hover, .project-showcase:hover, .education-card:hover, .contact-form:hover { transform: translateY(-3px); border-color: rgba(56,189,248,.32); box-shadow: 0 24px 65px rgba(2,6,23,.62), 0 0 28px rgba(56,189,248,.05); }
+.scroll-reveal { opacity: 0; transform: translateY(22px); transition: opacity 680ms cubic-bezier(.2,.8,.2,1), transform 680ms cubic-bezier(.2,.8,.2,1); }
+.scroll-reveal.is-visible { opacity: 1; transform: translateY(0); }
+.skill-footnote { display: inline-flex; margin-top: 1rem; color: var(--neon-blue); font-family: var(--font-mono); font-size: .7rem; letter-spacing: .02em; }
+.skill-card { min-height: 100%; }
+.skill-card:hover .skill-icon-wrap { transform: rotate(-5deg) scale(1.06); }
+.skill-icon-wrap { transition: transform 260ms ease; }
+.social-card { transition: transform 260ms ease, border-color 260ms ease, background 260ms ease; }
+.social-card:hover { background: rgba(20,27,46,.92); }
+.contact-section { position: relative; }
+.contact-section::before { content: ''; position: absolute; inset: 12% 0 0; pointer-events: none; background: radial-gradient(ellipse at 50% 70%, rgba(56,189,248,.055), transparent 58%); }
+.contact-section > .container { position: relative; }
+.contact-form__intro { margin-bottom: .2rem; }
+.contact-form__kicker { display: inline-block; color: var(--neon-blue); font-family: var(--font-mono); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; margin-bottom: .45rem; }
+.field input, .field textarea { transition: border-color 220ms ease, box-shadow 220ms ease, background 220ms ease; }
+.field input:hover, .field textarea:hover { border-color: rgba(148,163,184,.34); }
+.field input:focus, .field textarea:focus { border-color: var(--neon-blue); box-shadow: 0 0 0 4px rgba(56,189,248,.09); background: rgba(6,7,11,.88); }
+.field textarea { resize: vertical; min-height: 132px; }
+.contact-submit { width: 100%; }
+.cursor-glow { position: fixed; z-index: 2; left: 0; top: 0; width: 250px; height: 250px; border-radius: 50%; pointer-events: none; opacity: 0; transform: translate3d(calc(var(--cursor-x, -400px) - 50%), calc(var(--cursor-y, -400px) - 50%), 0); background: radial-gradient(circle, rgba(56,189,248,.075), rgba(139,92,246,.035) 42%, transparent 72%); transition: opacity 240ms ease; }
+.cursor-glow--visible { opacity: 1; }
+.scroll-progress { position: fixed; z-index: 100; top: 0; left: 0; width: 100%; height: 3px; transform-origin: left center; background: var(--gradient-accent); transform: scaleX(0); animation: portfolio-progress linear both; animation-timeline: scroll(root); }
+@keyframes portfolio-progress { to { transform: scaleX(1); } }
+.hero__card { animation: card-float 8s ease-in-out infinite; }
+@keyframes card-float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-7px); } }
+@media (hover: none), (pointer: coarse) { .cursor-glow { display: none; } }
+@media (max-width: 560px) {
+  .container { width: min(100% - 1.5rem, 1140px); }
+  .hero { padding-top: 3.5rem; }
+  .hero__title { font-size: clamp(2.25rem, 11vw, 3.2rem); overflow-wrap: anywhere; }
+  .hero__actions .btn { width: 100%; }
+  .profile-code { padding: 1rem; font-size: .75rem; }
+  .code-row { flex-wrap: wrap; }
+  .code-val { text-align: left; overflow-wrap: anywhere; }
+  .contact-form { padding: 1.2rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .scroll-reveal { opacity: 1; transform: none; transition: none; }
+  .hero__card { animation: none; }
+  .cursor-glow, .scroll-progress { display: none; }
+}

@@ -9,8 +9,11 @@ export default function EducationAndLearning() {
           <div className="section-header">
             <span className="section-eyebrow">04 / Education</span>
             <h2 id="education-heading" className="section-title">
-              Academic <span className="gradient-text">background</span>
+              Learning today. <span className="gradient-text">Building for tomorrow.</span>
             </h2>
+            <p className="section-desc">
+              My academic journey is where I am developing the problem-solving and programming foundations for a career in technology.
+            </p>
           </div>
 
           <div className="glass-card education-card">
@@ -19,14 +22,14 @@ export default function EducationAndLearning() {
             </div>
             <div className="education-card__body">
               <div className="education-card__meta">
-                <span className="status-badge">Expected Graduation: {PROFILE.education.graduationYear}</span>
+                <span className="status-badge">Expected graduation · {PROFILE.education.graduationYear}</span>
                 <span className="education-status">{PROFILE.education.status}</span>
               </div>
               <h3 className="education-degree">{PROFILE.education.degree}</h3>
               <p className="education-college">{PROFILE.education.institution}</p>
               <p className="education-note">
-                Building core foundations in computer science, object-oriented programming in Java,
-                and modern web engineering.
+                Building knowledge in computer science, Java programming, object-oriented concepts,
+                and modern web development through classes and hands-on practice.
               </p>
             </div>
           </div>
@@ -36,12 +39,12 @@ export default function EducationAndLearning() {
       <section className="section" id="learning" aria-labelledby="learning-heading">
         <div className="container">
           <div className="section-header">
-            <span className="section-eyebrow">05 / Currently Learning</span>
+            <span className="section-eyebrow">05 / What I&apos;m learning</span>
             <h2 id="learning-heading" className="section-title">
-              Continuous growth &amp; <span className="gradient-text">next milestones</span>
+              Progress over promises. <span className="gradient-text">One skill at a time.</span>
             </h2>
             <p className="section-desc">
-              Technologies and concepts I am actively exploring through study and hands-on practice.
+              These are active learning areas, not claims of professional expertise.
             </p>
           </div>
 
