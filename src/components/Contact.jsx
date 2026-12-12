@@ -32,14 +32,17 @@ export default function Contact() {
     setIsSending(true);
 
     try {
-      const response = await fetch('/.netlify/functions/contact', {
+      const formData = new URLSearchParams({
+        'form-name': 'contact',
+        name: name.trim(),
+        email: email.trim(),
+        message: message.trim()
+      });
+
+      const response = await fetch('/', {
         method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          name: name.trim(),
-          email: email.trim(),
-          message: message.trim()
-        })
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: formData.toString()
       });
 
       if (!response.ok) {
@@ -91,7 +94,8 @@ export default function Contact() {
             </a>
           </div>
 
-          <form className="glass-card contact-form" onSubmit={handleSubmit}>
+          <form className="glass-card contact-form" name="contact" method="POST" data-netlify="true" onSubmit={handleSubmit}>
+            <input type="hidden" name="form-name" value="contact" />
             <div className="contact-form__intro">
               <span className="contact-form__kicker">A quick note</span>
               <h3 className="card-subtitle">Send a message</h3>
@@ -105,6 +109,7 @@ export default function Contact() {
               <input
                 id="contact-name"
                 type="text"
+                name="name"
                 autoComplete="name"
                 value={formState.name}
                 onChange={(e) => setFormState((prev) => ({ ...prev, name: e.target.value }))}
@@ -118,6 +123,7 @@ export default function Contact() {
               <input
                 id="contact-email"
                 type="email"
+                name="email"
                 autoComplete="email"
                 value={formState.email}
                 onChange={(e) => setFormState((prev) => ({ ...prev, email: e.target.value }))}
@@ -130,6 +136,7 @@ export default function Contact() {
               <label htmlFor="contact-message">Your message</label>
               <textarea
                 id="contact-message"
+                name="message"
                 rows="5"
                 value={formState.message}
                 onChange={(e) => setFormState((prev) => ({ ...prev, message: e.target.value }))}
