@@ -5,34 +5,38 @@ export default function About() {
     <section className="section" id="about" aria-labelledby="about-heading">
       <div className="container">
         <div className="section-header">
-          <span className="section-eyebrow">01 / About Me</span>
+          <span className="section-eyebrow">01 / A little about me</span>
           <h2 id="about-heading" className="section-title">
-            Driven by curiosity, <span className="gradient-text">grounded in fundamentals</span>
+            Curious by nature. <span className="gradient-text">Building step by step.</span>
           </h2>
+          <p className="section-desc">
+            A student developer focused on learning the fundamentals and turning that learning into practical projects.
+          </p>
         </div>
 
         <div className="about-grid">
           <div className="glass-card about-card">
             <p className="about-text">
               I&apos;m <strong>{PROFILE.name}</strong>, a B.Tech Computer Science and Engineering
-              undergraduate at <strong>{PROFILE.education.institution}</strong> (graduating in{' '}
-              <strong>{PROFILE.education.graduationYear}</strong>).
+              student at <strong>{PROFILE.education.institution}</strong>, with an expected
+              graduation year of <strong>{PROFILE.education.graduationYear}</strong>.
             </p>
             <p className="about-text">
-              As an aspiring Software Developer, I focus on building clean, responsive web
-              experiences from the ground up while strengthening my core programming skills in Java
-              and Object-Oriented Programming.
+              I enjoy creating responsive web pages and interactive browser experiences. I am
+              strengthening my HTML, CSS, JavaScript, Java, and object-oriented programming
+              foundations through regular practice and independent projects.
             </p>
             <p className="about-text">
-              Alongside web engineering, I am deeply interested in how Artificial Intelligence,
-              Generative AI, and AI Agents are shaping modern software tools.
+              I am also exploring Artificial Intelligence, Generative AI, and AI agents. My goal
+              is to keep learning, build useful software, and grow through real development
+              experience and collaboration.
             </p>
           </div>
 
           <div className="glass-card interests-card">
-            <h3 className="card-subtitle">Career Interests &amp; Direction</h3>
+            <h3 className="card-subtitle">What I&apos;m working towards</h3>
             <p className="card-muted">
-              Areas I am actively studying and aiming to build real-world projects in:
+              Topics I am learning now and hope to explore through future projects:
             </p>
             <ul className="interest-list" aria-label="Career interests">
               {PROFILE.interests.map((interest) => (
