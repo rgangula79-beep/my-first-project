@@ -1,10 +1,10 @@
 export const PROFILE = {
   name: 'G. Rajesh Kumar',
   shortName: 'Rajesh Kumar',
-  tagline: 'B.Tech CSE Student & Aspiring Software Developer',
-  headline: 'Building thoughtful web interfaces and exploring intelligent software systems.',
+  tagline: 'Computer Science Student · Developer in Progress',
+  headline: 'I build clean web experiences and keep learning how software works.',
   intro:
-    'I am a Computer Science and Engineering undergraduate at Sri Indu College of Engineering and Technology (graduating 2029), focused on mastering core software engineering, modern frontend development, and the foundations of AI.',
+    'I am a B.Tech Computer Science and Engineering student at Sri Indu College of Engineering and Technology, graduating in 2029. I enjoy turning ideas into responsive websites while strengthening my foundations in Java, web development, and AI.',
   education: {
     degree: 'B.Tech in Computer Science and Engineering',
     institution: 'Sri Indu College of Engineering and Technology',
@@ -12,7 +12,7 @@ export const PROFILE = {
     status: 'Undergraduate Student',
   },
   interests: [
-    'Full Stack Web Development',
+    'Frontend & Full Stack Development',
     'Artificial Intelligence',
     'Generative AI',
     'AI Agents',
@@ -21,7 +21,7 @@ export const PROFILE = {
   socials: {
     linkedin: 'https://www.linkedin.com/in/rajesh-gangula-8a54b4421/',
     instagram: 'https://www.instagram.com/_rajesh_153_/',
-    github: null, // Verified GitHub profile URL not yet provided
+    github: 'https://github.com/rgangula79-beep',
   },
 };
 
@@ -30,35 +30,35 @@ export const SKILLS = [
     name: 'HTML',
     category: 'Frontend Markup',
     description:
-      'Semantic document structure, accessible landmarks, forms, and clean SEO-friendly page architecture.',
+      'Building structured pages with semantic elements, accessible forms, and clear content hierarchy.',
     accent: 'blue',
   },
   {
     name: 'CSS',
     category: 'Styling & Layout',
     description:
-      'Responsive Flexbox and CSS Grid layouts, custom properties, modern glassmorphism, and smooth transitions.',
+      'Practising responsive layouts with Flexbox and Grid, reusable styles, visual hierarchy, and transitions.',
     accent: 'violet',
   },
   {
     name: 'JavaScript',
     category: 'Interactive Logic',
     description:
-      'DOM manipulation, interactive UI state, client-side form validation, event handling, and modular ES6+ code.',
+      'Working with DOM updates, events, interactive components, form validation, and modern JavaScript syntax.',
     accent: 'cyan',
   },
   {
     name: 'Java',
     category: 'Core Programming',
     description:
-      'Strong programming fundamentals in Java for algorithmic thinking, problem-solving, and structured application logic.',
+      'Developing programming fundamentals through classes, objects, control flow, arrays, and problem-solving practice.',
     accent: 'blue',
   },
   {
     name: 'Object-Oriented Programming',
     category: 'Software Design',
     description:
-      'Applying encapsulation, abstraction, inheritance, and polymorphism to write modular, maintainable code.',
+      'Learning to apply encapsulation, abstraction, inheritance, and polymorphism in clear, reusable programs.',
     accent: 'violet',
   },
 ];
@@ -66,17 +66,17 @@ export const SKILLS = [
 export const LEARNING_TRACKS = [
   {
     title: 'Full Stack Web Development',
-    focus: 'Component-driven UI with React, responsive CSS architecture, and end-to-end web application workflows.',
-    tag: 'Active Focus',
+    focus: 'Building on frontend foundations while learning React, APIs, databases, and how web applications work end to end.',
+    tag: 'Current Focus',
   },
   {
     title: 'Artificial Intelligence & Generative AI',
-    focus: 'Understanding foundational AI concepts, modern LLM capabilities, and practical ways AI enhances software.',
+    focus: 'Exploring AI fundamentals, large language models, and practical ways intelligent tools can support software.',
     tag: 'Exploring',
   },
   {
     title: 'AI Agents & Software Engineering',
-    focus: 'Learning how autonomous agent workflows, clean OOP principles, and structured engineering practices fit together.',
+    focus: 'Learning the foundations of agent workflows alongside object-oriented design and good engineering habits.',
     tag: 'Building Foundations',
   },
 ];
@@ -84,16 +84,16 @@ export const LEARNING_TRACKS = [
 export const MIGNONS_PROJECT = {
   id: 'mignons-website',
   title: "Mignon's Coffee & Dessert House Website",
-  badge: 'Independent Portfolio Concept · Frontend Demo',
+  badge: 'Independent Frontend Demo',
   disclaimer:
     "Independent portfolio concept created for frontend practice and showcase. Not an official website or commissioned client project of Mignon's Coffee & Dessert House.",
   summary:
-    'A responsive single-page café showcase built from scratch using semantic HTML, custom CSS, and vanilla JavaScript, and deployed live on Netlify.',
+    'A responsive café website concept built with HTML, CSS, and JavaScript. It brings together a menu, category filters, gallery layout, and a mobile-friendly navigation experience.',
   highlights: [
-    'Responsive layout with collapsible mobile navigation drawer',
-    'Interactive Menu section with 4 working category filter tabs (All, Coffee, Desserts, Bites)',
-    'Editorial hero section with custom animated SVG coffee illustration',
-    'Six-tile CSS Grid gallery layout and client-side validated demo contact form',
+    'Responsive layout with a collapsible mobile navigation menu',
+    'Menu cards with working category filters for coffee, desserts, and bites',
+    'Custom hero illustration and a multi-column gallery layout',
+    'Client-side form validation for a frontend demonstration',
   ],
   technologies: ['HTML', 'CSS', 'JavaScript'],
   liveUrl: 'https://storied-lokum-3adf8a.netlify.app/',
@@ -105,7 +105,7 @@ export const MIGNONS_PROJECT = {
       filename: 'homepage.png',
       src: '/screenshots/mignons/homepage.png',
       alt: "Desktop homepage hero section of Mignon's Coffee & Dessert House website demo",
-      caption: 'Desktop hero section featuring typography, call-to-action buttons, and custom SVG cup illustration.',
+      caption: 'Homepage concept with a clear headline, calls to action, and a custom coffee illustration.',
     },
     {
       id: 'menu',
@@ -113,7 +113,7 @@ export const MIGNONS_PROJECT = {
       filename: 'menu.png',
       src: '/screenshots/mignons/menu.png',
       alt: "Menu section of Mignon's website showing category filter tabs and menu cards",
-      caption: 'Interactive Menu section with All, Coffee, Desserts, and Bites category filter tabs.',
+      caption: 'Menu section with category filters for browsing the sample items.',
     },
     {
       id: 'gallery',
@@ -121,7 +121,7 @@ export const MIGNONS_PROJECT = {
       filename: 'gallery.png',
       src: '/screenshots/mignons/gallery.png',
       alt: "Gallery section of Mignon's website showing placeholder layout tiles",
-      caption: 'Responsive CSS Grid gallery using clearly labeled placeholder tiles.',
+      caption: 'Gallery concept arranged in a responsive CSS Grid layout.',
     },
     {
       id: 'mobile',
@@ -129,7 +129,7 @@ export const MIGNONS_PROJECT = {
       filename: 'mobile.png',
       src: '/screenshots/mignons/mobile.png',
       alt: "Mobile responsive view of Mignon's website showing collapsible menu icon and single-column cards",
-      caption: 'Mobile responsive layout with hamburger navigation button and single-column card stacking.',
+      caption: 'Mobile layout with a collapsible navigation menu and stacked content cards.',
     },
   ],
 };
