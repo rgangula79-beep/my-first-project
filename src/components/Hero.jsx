@@ -18,7 +18,7 @@ export default function Hero() {
           </div>
 
           <h1 id="hero-heading" className="hero__title reveal" style={{ '--delay': '0.12s' }}>
-            Hi, I&apos;m <span className="gradient-text">{PROFILE.name}</span>
+            Hello, I&apos;m <span className="gradient-text">{PROFILE.name}</span>
           </h1>
 
           <p className="hero__subtitle reveal" style={{ '--delay': '0.2s' }}>
@@ -31,11 +31,11 @@ export default function Hero() {
 
           <div className="hero__actions reveal" style={{ '--delay': '0.32s' }}>
             <a href="#projects" className="btn btn--primary">
-              <span>Explore Featured Project</span>
+              <span>Explore my work</span>
               <ArrowRightIcon className="icon icon--sm" />
             </a>
             <a href="#contact" className="btn btn--glass">
-              <span>Connect With Me</span>
+              <span>Get in touch</span>
             </a>
             <a
               href={PROFILE.socials.linkedin}
@@ -57,12 +57,12 @@ export default function Hero() {
               <span />
               <span />
             </div>
-            <span className="terminal-label">profile.config.js</span>
+            <span className="terminal-label">about-me.json</span>
           </div>
 
           <div className="profile-code">
             <div className="code-row">
-              <span className="code-key">student</span>
+              <span className="code-key">name</span>
               <span className="code-val">&quot;{PROFILE.name}&quot;</span>
             </div>
             <div className="code-row">
@@ -78,7 +78,7 @@ export default function Hero() {
               <span className="code-val code-val--accent">{PROFILE.education.graduationYear}</span>
             </div>
             <div className="code-block">
-              <span className="code-key">focusAreas</span>
+              <span className="code-key">currentlyExploring</span>
               <div className="code-tags">
                 {PROFILE.interests.map((interest) => (
                   <span key={interest} className="mini-tag">
