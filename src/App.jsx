@@ -12,7 +12,7 @@ export default function App() {
   useEffect(() => {
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     const revealTargets = document.querySelectorAll(
-      '.section-header, .about-card, .interests-card, .skill-card, .project-showcase, .education-card, .learning-card, .contact-links, .contact-form'
+      '.section-header, .about-card, .interests-card, .skill-card, .project-showcase, .education-card, .learning-card, .contact-links, .contact-form, .social-card, .interest-pill, .project-badge, .tech-pill'
     );
 
     if (!reduceMotion && 'IntersectionObserver' in window) {
@@ -27,10 +27,7 @@ export default function App() {
         },
         { threshold: 0.12, rootMargin: '0px 0px -36px 0px' }
       );
-      revealTargets.forEach((target) => {
-        target.classList.add('scroll-reveal');
-        observer.observe(target);
-      });
+      revealTargets.forEach((target, index) => {\n        target.style.setProperty('--reveal-delay', `${(index % 6) * 65}ms`);\n        target.classList.add('scroll-reveal');\n        observer.observe(target);\n      });
       return () => observer.disconnect();
     }
 
